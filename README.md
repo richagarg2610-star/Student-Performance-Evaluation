@@ -44,10 +44,6 @@ Data Privacy
 The dataset used in this project is fictional and created for educational and portfolio demonstration purposes. It does not represent real students or individuals.
 
 
-# Student Performance Analysis Dashboard
-
-An Excel dashboard analysing 100 student records across six subjects.
-
 ![Dashboard screenshot](dashboard.png)
 
 Conclusion
