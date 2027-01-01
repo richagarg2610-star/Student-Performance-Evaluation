@@ -44,7 +44,7 @@ Data Privacy
 The dataset used in this project is fictional and created for educational and portfolio demonstration purposes. It does not represent real students or individuals.
 
 
-![Dashboard screenshot](dashboard.png)
+![Dashboard screenshot](Dashboard_Png.png)
 
 Conclusion
 This project demonstrates practical Microsoft Excel skills for data analysis, reporting, and visualization.
